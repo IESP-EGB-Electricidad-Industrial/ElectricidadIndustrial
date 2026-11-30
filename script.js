@@ -7,7 +7,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "PONENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****533"
     },
     "0002": {
@@ -15,7 +15,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****811"
     },
     "0003": {
@@ -23,7 +23,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****442"
     },
     "0004": {
@@ -31,7 +31,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****624"
     },
     "0005": {
@@ -39,7 +39,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****801"
     },
     "0006": {
@@ -47,7 +47,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****244"
     },
     "0007": {
@@ -55,7 +55,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****821"
     },
     "0008": {
@@ -63,7 +63,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****949"
     },
     "0009": {
@@ -71,7 +71,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****309"
     },
     "0010": {
@@ -79,7 +79,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****343"
     },
     "0011": {
@@ -87,7 +87,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****877"
     },
     "0012": {
@@ -95,7 +95,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****360"
     },
     "0013": {
@@ -103,7 +103,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****696"
     },
     "0014": {
@@ -111,7 +111,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****585"
     },
     "0015": {
@@ -119,7 +119,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****821"
     },
     "0016": {
@@ -127,7 +127,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****850"
     },
     "0017": {
@@ -135,7 +135,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****242"
     },
     "0018": {
@@ -143,7 +143,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****834"
     },
     "0019": {
@@ -151,7 +151,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****353"
     },
     "0020": {
@@ -159,7 +159,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****537"
     },
     "0021": {
@@ -167,7 +167,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****318"
     },
     "0022": {
@@ -175,7 +175,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****838"
     },
     "0023": {
@@ -183,7 +183,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****766"
     },
     "0024": {
@@ -191,7 +191,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****895"
     },
     "0025": {
@@ -199,7 +199,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****255"
     },
     "0026": {
@@ -207,7 +207,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****125"
     },
     "0027": {
@@ -215,7 +215,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****172"
     },
     "0028": {
@@ -223,7 +223,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****515"
     },
     "0029": {
@@ -231,7 +231,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****686"
     },
     "0030": {
@@ -239,7 +239,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****258"
     },
     "0031": {
@@ -247,7 +247,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****716"
     },
     "0032": {
@@ -255,7 +255,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****319"
     },
     "0033": {
@@ -263,7 +263,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****122"
     },
     "0034": {
@@ -271,7 +271,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****741"
     },
     "0035": {
@@ -279,7 +279,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****594"
     },
     "0036": {
@@ -287,7 +287,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****782"
     },
     "0037": {
@@ -295,7 +295,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****035"
     },
     "0038": {
@@ -303,7 +303,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****283"
     },
     "0039": {
@@ -311,7 +311,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****671"
     },
     "0040": {
@@ -319,7 +319,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****826"
     },
     "0041": {
@@ -327,7 +327,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****140"
     },
     "0042": {
@@ -335,7 +335,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****114"
     },
     "0043": {
@@ -343,7 +343,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****518"
     },
     "0044": {
@@ -351,7 +351,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****705"
     },
     "0045": {
@@ -359,7 +359,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****496"
     },
     "0046": {
@@ -367,7 +367,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****623"
     },
     "0047": {
@@ -375,7 +375,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****520"
     },
     "0048": {
@@ -383,7 +383,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****140"
     },
     "0049": {
@@ -391,7 +391,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****062"
     },
     "0050": {
@@ -399,7 +399,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****802"
     },
     "0051": {
@@ -407,7 +407,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****795"
     },
     "0052": {
@@ -415,7 +415,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****901"
     },
     "0053": {
@@ -423,7 +423,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****340"
     },
     "0054": {
@@ -431,7 +431,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****418"
     },
     "0055": {
@@ -439,7 +439,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****832"
     },
     "0056": {
@@ -447,7 +447,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****812"
     },
     "0057": {
@@ -455,7 +455,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****393"
     },
     "0058": {
@@ -463,7 +463,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****083"
     },
     "0059": {
@@ -471,7 +471,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****550"
     },
     "0060": {
@@ -479,7 +479,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****901"
     },
     "0061": {
@@ -487,7 +487,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****166"
     },
     "0062": {
@@ -495,7 +495,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****076"
     },
     "0063": {
@@ -503,7 +503,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****860"
     },
     "0064": {
@@ -511,7 +511,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****750"
     },
     "0065": {
@@ -519,7 +519,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****346"
     },
     "0066": {
@@ -527,7 +527,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****846"
     },
     "0067": {
@@ -535,7 +535,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****367"
     },
     "0068": {
@@ -543,7 +543,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****560"
     },
     "0069": {
@@ -551,7 +551,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****261"
     },
     "0070": {
@@ -559,7 +559,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****506"
     },
     "0071": {
@@ -567,7 +567,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****158"
     },
     "0072": {
@@ -575,7 +575,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****065"
     },
     "0073": {
@@ -583,7 +583,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****957"
     },
     "0074": {
@@ -591,7 +591,7 @@ const baseDeDatos = {
         curso: "PLC e HMI para la Industria 4.0: Fundamentos y Aplicaciones",
         condicion: "ASISTENTE",
         horas: "96",
-        fecha: "16/10 al 04/12",
+        fecha: "16/11 al 04/12",
         dni: "*****073"
     }
 };
